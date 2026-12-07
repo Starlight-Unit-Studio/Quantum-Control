@@ -75,6 +75,10 @@ The service mutation surface is intentionally tiny. `quantum-control.service`,
 Ollama, Apache, databases and arbitrary systemd units cannot currently be
 started, stopped or restarted by Quantum Control.
 
+## Privacy and operator responsibility
+
+The [privacy and audit lifecycle guide](docs/PRIVACY.md) documents actor and grant data, audit evidence, host inspection, retention and rights handling. Each deployment needs a separate reviewed privacy notice and retention policy. The v1alpha1 audit chain has no automatic deletion/rotation; do not treat it as an unlimited lawful retention policy.
+
 ## Quick start
 
 Requirements:

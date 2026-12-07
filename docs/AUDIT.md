@@ -103,6 +103,10 @@ evidence. Operators must provision enough storage for the audit history.
 A future rotation design must preserve verifiable chain boundaries and archive
 metadata before it can become an automated feature.
 
+## Privacy and retention acceptance
+
+The absence of automated rotation is an implementation limitation, not a GDPR retention policy. The operator must review and document lawful retention and restricted access for personal data in audit records, grant state, logs and archives. See [privacy and audit lifecycle](PRIVACY.md). Do not modify the existing hash chain or weaken anti-replay/authorization to implement erasure.
+
 ## Export policy
 
 The permission-scoped read API is the supported online export surface.

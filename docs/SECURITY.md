@@ -38,6 +38,10 @@ The first mutation adapter can start, stop or restart only
 `quantum-runtime.service`. It constructs a fixed `systemctl` argument vector and
 never invokes a shell.
 
+## Privacy and data minimization
+
+See [privacy and audit lifecycle](PRIVACY.md) for the actual data inventory, operator responsibilities, redaction limits and retention acceptance. Avoid embedding unnecessary personal information in actor IDs, display names and operation parameters.
+
 ## Identity and authorization
 
 Quantum Control distinguishes three actor kinds:
